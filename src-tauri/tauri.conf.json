@@ -1,0 +1,120 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Boo",
+  "version": "0.1.0",
+  "identifier": "com.boo.ghost",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "macOSPrivateApi": true,
+    "withGlobalTauri": false,
+    "windows": [
+      {
+        "label": "main",
+        "title": "Boo",
+        "url": "index.html",
+        "width": 180,
+        "height": 220,
+        "minWidth": 140,
+        "minHeight": 170,
+        "maxWidth": 320,
+        "maxHeight": 392,
+        "transparent": true,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "closable": false,
+        "focus": false,
+        "focusable": false,
+        "acceptFirstMouse": true,
+        "visibleOnAllWorkspaces": true,
+        "skipTaskbar": true,
+        "shadow": false,
+        "center": true,
+        "visible": false,
+        "backgroundThrottling": "disabled",
+        "backgroundColor": "#00000000"
+      },
+      {
+        "label": "menu",
+        "title": "Boo Menu",
+        "url": "index.html?window=menu",
+        "width": 288,
+        "height": 404,
+        "transparent": true,
+        "decorations": false,
+        "alwaysOnTop": true,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "closable": false,
+        "focus": true,
+        "focusable": true,
+        "visible": false,
+        "visibleOnAllWorkspaces": true,
+        "skipTaskbar": true,
+        "shadow": false,
+        "backgroundColor": "#00000000",
+        "windowEffects": {
+          "effects": ["liquidGlassRegular", "popover"],
+          "state": "active",
+          "radius": 18,
+          "interactive": true
+        }
+      },
+      {
+        "label": "settings",
+        "title": "Boo Settings",
+        "url": "index.html?window=settings",
+        "width": 420,
+        "height": 680,
+        "transparent": true,
+        "decorations": false,
+        "alwaysOnTop": false,
+        "resizable": false,
+        "maximizable": false,
+        "minimizable": false,
+        "closable": false,
+        "focus": true,
+        "focusable": true,
+        "visible": false,
+        "skipTaskbar": true,
+        "shadow": false,
+        "backgroundColor": "#00000000",
+        "windowEffects": {
+          "effects": ["liquidGlassRegular", "popover"],
+          "state": "active",
+          "radius": 22,
+          "interactive": true
+        }
+      }
+    ],
+    "security": {
+      "csp": null
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["app"],
+    "publisher": "Boo",
+    "category": "Entertainment",
+    "shortDescription": "A tiny living ghost for your Mac desktop",
+    "longDescription": "Boo is a playful, procedural 3D ghost companion that floats above your desktop, reacts to your touch, and keeps you company.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.icns",
+      "icons/icon.ico"
+    ],
+    "macOS": {
+      "minimumSystemVersion": "11.0"
+    }
+  }
+}
